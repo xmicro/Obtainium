@@ -17,6 +17,8 @@ Follows upstream while adding support for updating apps via GitHub Actions/CI bu
 
 This project will hopefully die as soon as the PR representing it is accepted into upstream Obtainium. But until then, I will maintain this as best I can. I already use it for my own use. Feel free to submit issue reports or contributions.
 
+Download here for now: https://github.com/xmicro/Obtainium/actions/runs/45359892982
+
 More info:
 - [Obtainium Wiki](https://wiki.obtainium.imranr.dev/) ([repository](https://github.com/ImranR98/Obtainium-Wiki))
 - [Deep Links](https://wiki.obtainium.imranr.dev/deep_links/) - link straight to an import, or add a badge to your own project
