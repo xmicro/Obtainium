@@ -17,7 +17,7 @@ Follows upstream while adding support for updating apps via GitHub Actions/CI bu
 
 This project will hopefully die as soon as the PR representing it is accepted into upstream Obtainium. But until then, I will maintain this as best I can. I already use it for my own use. Feel free to submit issue reports or contributions.
 
-Download here for now: https://github.com/xmicro/Obtainium/actions/runs/45359892982
+Download here for now: https://github.com/xmicro/Obtainium/releases/tag/artifacts-v11-preview (signed) or  https://github.com/xmicro/Obtainium/actions/runs/45359892982 (raw, unsigned)
 
 Disclaimer: Made with the assistance of AI. Not a zero-shot/"AI slop" project. Design was human-directed and involved extensive iteration. Manually verified and tested. Cross-audited by different agents.
 
