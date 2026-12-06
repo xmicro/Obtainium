@@ -1,11 +1,21 @@
 <!-- <div align="center"><a href="https://github.com/Safouene1/support-palestine-banner/blob/master/Markdown-pages/Support.md"><img src="https://raw.githubusercontent.com/Safouene1/support-palestine-banner/master/banner-support.svg" alt="Support Palestine" style="width: 100%;"></a></div> -->
 <!-- Banner temporarily removed for reasons, will re-enable or replace shortly -->
 
-# ![Obtainium Icon](./assets/graphics/icon_small.png) Obtainium
+# ![Obtainium Icon](./assets/graphics/icon_small.png) Obtainium (with Actions support!)
 
 Get Android app updates straight from the source.
 
 Obtainium allows you to install and update apps directly from their releases pages, and receive notifications when new releases are made available.
+
+Follows upstream while adding support for updating apps via GitHub Actions/CI builds! Supports: 
+* GitHub API token authentication w/ nightly.link fallback
+* easy search and selection of workflows, artifacts, and APK files
+* both custom string and regex support for artifact, APK, and ZIP file names
+* easy validity compatibility check across runs!
+* APK/XAPK/etc. support in nested ZIPs
+* and more!
+
+This project will hopefully die as soon as the PR representing it is accepted into upstream Obtainium. But until then, I will maintain this as best I can. I already use it for my own use. Feel free to submit issue reports or contributions.
 
 More info:
 - [Obtainium Wiki](https://wiki.obtainium.imranr.dev/) ([repository](https://github.com/ImranR98/Obtainium-Wiki))
