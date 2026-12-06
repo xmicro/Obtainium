@@ -1,7 +1,7 @@
 <!-- <div align="center"><a href="https://github.com/Safouene1/support-palestine-banner/blob/master/Markdown-pages/Support.md"><img src="https://raw.githubusercontent.com/Safouene1/support-palestine-banner/master/banner-support.svg" alt="Support Palestine" style="width: 100%;"></a></div> -->
 <!-- Banner temporarily removed for reasons, will re-enable or replace shortly -->
 
-# ![Obtainium Icon](./assets/graphics/icon_small.png) Obtainium Actions |GitHub Actions support!
+# ![Obtainium Icon](./assets/graphics/icon_small.png) Obtainium Actions | GitHub Actions support!
 
 Get Android app updates straight from the source.
 
