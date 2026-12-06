@@ -19,6 +19,8 @@ This project will hopefully die as soon as the PR representing it is accepted in
 
 Download here for now: https://github.com/xmicro/Obtainium/actions/runs/45359892982
 
+Disclaimer: Made with the assistance of AI. Not a zero-shot/"AI slop" project. Design was human-directed and involved extensive iteration. Manually verified and tested. Cross-audited by different agents.
+
 More info:
 - [Obtainium Wiki](https://wiki.obtainium.imranr.dev/) ([repository](https://github.com/ImranR98/Obtainium-Wiki))
 - [Deep Links](https://wiki.obtainium.imranr.dev/deep_links/) - link straight to an import, or add a badge to your own project
