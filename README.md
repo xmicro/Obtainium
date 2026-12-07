@@ -16,7 +16,7 @@ Follows upstream while adding support for updating apps via GitHub Actions/CI bu
 * APK/XAPK/etc. support in nested ZIPs
 * and more!
 
-This goal of this project is to eventually be merged into upstream Obtainium : https://github.com/ImranR98/Obtainium/pull/3551. The project will die when the PR representing it is hopefully accepted. But until then, I will maintain this as best I can. I already use it for my own use. Feel free to submit issue reports or contributions.
+This goal of this project is to eventually be merged into upstream Obtainium: https://github.com/ImranR98/Obtainium/pull/3551. The project will die when the PR representing it is hopefully accepted. But until then, I will maintain this as best I can. I already use it for my own use. Feel free to submit issue reports or contributions.
 
 Download here for now: https://github.com/xmicro/Obtainium/releases/tag/artifacts-v11-preview (signed) or  https://github.com/xmicro/Obtainium/actions/runs/45359892982 (raw, unsigned)
 
